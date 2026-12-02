@@ -1,5 +1,6 @@
-# Dota 2 Adaptive Hero Engine (Patch 7.42a)
+﻿# Dota 2 Hero Engine v13 (Pos-4 & Economy Edition · Patch 7.42a)
 
-Self-contained offline/static draft picker, hero pool optimizer, anti-mirage screener, and SPRT fast-kill bailout tracker for Offlane (Pos 3) and Mid (Pos 2).
+Self-contained static draft picker, Pos-4-conditioned pool builder, 4-stage post-game autopsy ("What Went Wrong?"), OpenDota browser ingestion, and dual-channel SPRT tracker.
 
-Live page: https://caiquelira.github.io/dota2-hero-engine/
+- Live v13 Engine: https://caiquelira.github.io/dota2-hero-engine/
+- Archived v12.1 Engine: https://caiquelira.github.io/dota2-hero-engine/v12.html
